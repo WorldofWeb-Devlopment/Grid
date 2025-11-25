@@ -95,8 +95,6 @@ input[type="Submit"]{
   padding: 1.5rem 2.5rem;
   border-radius: 1rem;
  text-align: center;
-  
-
 }
 .signup1{
   grid-area: signup1;
