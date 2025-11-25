@@ -1,0 +1,106 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root{
+  font-size: 10px;
+}
+a{
+  text-decoration: none;
+}
+.container{
+  display: grid;
+  grid-template-columns: repeat(6, 13rem);
+  grid-template-areas: 
+  "logo logo logo mini-title mini-title mini-title"
+  "description description description title title title"
+  "mainimage mainimage mainimage email-field email-field email-field"
+  "mainimage mainimage mainimage password-field password-field password-field"
+  "mainimage mainimage mainimage Submit Submit Submit"
+  "mainimage mainimage mainimage signup signup signup"
+  "mainimage mainimage mainimage signup1 signup1 signup1"
+  ;
+  place-content: center;
+  align-items: center;
+  padding: 1rem;
+  column-gap: 3rem;
+}
+.logo{
+  grid-area: logo;
+  justify-self: center;
+}
+.logo img{
+  height: 3rem;
+}
+.description{
+  grid-area: description;
+  text-align: center;
+}
+.mainimage{
+  grid-area: mainimage;
+}
+.mainimage img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.mini-title{
+  grid-area: mini-title;
+  text-transform: uppercase;
+  color: rgba(0,0,0,0.6);
+}
+.title{
+  grid-area: title;
+  font-size: 3rem;
+}
+.email-field,
+.password-field{
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 1rem;
+}
+.email-field{
+  grid-area: email-field;
+}
+.password-field{
+  grid-area: password-field;
+}
+input[type="Email"],
+input[type="Password"],
+input[type="Submit"]{
+  border: none;
+  background: none;
+  outline: none;
+  font-size: 1.6rem;
+  padding: 1.5rem 2.5rem;
+}
+input[type="Email"],
+input[type="Password"]{
+  border: 1px solid lightgray;
+  border-radius: 1rem;
+}
+input[type="Submit"]{
+  grid-area: Submit;
+  background-color: #242f9b;
+  color: white;
+  border-radius: 1rem;
+}
+.signup{
+  grid-area: signup;
+  font-size: 1.4rem;
+  background-color: #dbdffd;
+  padding: 1.5rem 2.5rem;
+  border-radius: 1rem;
+ text-align: center;
+  
+
+}
+.signup1{
+  grid-area: signup1;
+  font-size: 1.3rem;
+  padding: 1.5rem 2.5rem;
+  text-align: center;
+}
