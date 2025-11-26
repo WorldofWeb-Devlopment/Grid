@@ -13,7 +13,7 @@ a{
 }
 .container{
   display: grid;
-  grid-template-columns: repeat(6, 13rem);
+  grid-template-columns: repeat(6, 15rem);
   grid-template-areas: 
   "logo logo logo mini-title mini-title mini-title"
   "description description description title title title"
@@ -27,6 +27,8 @@ a{
   align-items: center;
   padding: 1rem;
   column-gap: 3rem;
+  height: 100vh;
+  
 }
 .logo{
   grid-area: logo;
@@ -61,6 +63,7 @@ a{
   display: grid;
   grid-template-rows: auto auto;
   gap: 1rem;
+  font-size: 1.4rem;
 }
 .email-field{
   grid-area: email-field;
@@ -87,6 +90,7 @@ input[type="Submit"]{
   background-color: #242f9b;
   color: white;
   border-radius: 1rem;
+  cursor: pointer;
 }
 .signup{
   grid-area: signup;
@@ -99,6 +103,6 @@ input[type="Submit"]{
 .signup1{
   grid-area: signup1;
   font-size: 1.3rem;
-  padding: 1.5rem 2.5rem;
+  padding: 1.5rem;
   text-align: center;
 }
